@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="camwel.css">
+    <style>
+        li a,
+        .dropbtn {
+            display: inline-block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        li a:hover,
+        .dropdown:hover .dropbtn {
+            background-color: rgb(203, 218, 245);
+        }
+
+        li.dropdown {
+            display: inline-block;
+            text-decoration: none;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+            z-index: 1;
+        }
+
+        .dropdown-content a {
+            color: black;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            text-align: left;
+        }
+
+        .dropdown-content a:hover {
+            background-color: rgb(195, 212, 226);
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header-section">
+            <div class="left-side-header"><span>Janki Market, Bhagwat Nagar Chauraha, Kumhrar, Patna.</span></div>
+            <div class="right-side-header">
+                <span>Monday to Saturday, 9 am to 7 pm</span>
+                <span>9921177888</span>
+                <span>9028388889</span>
+            </div>
+        </div>
+    </header>
+    <nav>
+        <div class="navbar-section">
+            <div class="nav-logo"><img src="https://camwel.org/assets/img/logo.webp?v=b2012380" width="80px"
+                    height="40px"></div>
+            <div class="nav-menu">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">about us</a></li>
+                    <li class="dropdown">
+                        <a href="javascript:void(0)" class="dropbtn">Product</a>
+                        <div class="dropdown-content">
+                            <a href="#">Core Banking Software</a>
+                            <a href="#">Nidhi Company Registration</a>
+                            <a href="#">Nidhi Company Software</a>
+                            <a href="#">HR Management Sodtware</a>
+                            <a href="#">Credit Co-opreative Sociaty Software</a>
+                            <a href="#">DSA Loan Management Software</a>
+                            <a href="#">Microfinance Company Registration</a>
+                            <a href="#">Microfinance Software</a>
+                            <a href="#">NBFC Software</a>
+                            <a href="#">Producer Company</a>
+                            <a href="#">MLM Software</a>
+                        </div>
+                    </li>
+                    <li><a href="#">development</a></li>
+                    <li><a href="#">Eduction</a></li>
+                    <li><a href="#">Portfolio</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="nav-botton">
+                <p>Request</p>
+            </div>
+        </div>
+
+    </nav>
+</body>
+
+</html>

@@ -1,0 +1,94 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ body {
+     background-color: aliceblue;
+ }
+
+ /* header-section */
+ .header-section {
+     background-color: rgb(117, 209, 235);
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     gap: 20px;
+     padding: 10px;
+ }
+
+ .left-side-header {
+     margin-left: 30px;
+     color: rgb(15, 75, 240);
+     font-weight: bold;
+ }
+
+ .right-side-header {
+     margin-right: 30px;
+     display: flex;
+     gap: 40px;
+ }
+
+ .right-side-header span {
+     color: rgb(53, 56, 235);
+     font-weight: bold;
+ }
+
+ /* navbar-section */
+ nav {
+     position: sticky;
+     top: 0;
+     z-index: 1000;
+ }
+
+ .navbar-section {
+     display: flex;
+     background-color: rgb(164, 219, 233);
+     justify-content: space-between;
+     align-items: center;
+ }
+
+ .nav-logo {
+     padding: 10px;
+
+ }
+
+ .menu-link {
+     justify-content: center;
+     align-items: center;
+ }
+
+ ul {
+     list-style-type: none;
+     display: flex;
+     gap: 30px;
+ }
+
+ ul a {
+     text-decoration: none;
+     font-size: 20px;
+ }
+
+ ul a:hover {
+     text-decoration: underline;
+     color: rgb(243, 237, 233);
+ }
+
+ /* nav-botton */
+ .nav-botton {
+     margin-right: 30px;
+     border: 1px solid white;
+     background-color: rgb(102, 187, 221);
+     color: white;
+     font-weight: bold;
+     border-radius: 10px;
+     padding: 10px;
+     text-align: center;
+     width: 100px;
+     transition: 0.4s;
+ }
+
+ .nav-botton:hover {
+     background-color: rgb(220, 227, 241);
+ }
